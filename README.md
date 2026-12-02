@@ -1,3 +1,3 @@
 # Git in VS code 
 
-Let's Make some code changes!
+This is where I will learn how to use Git in VS Code
